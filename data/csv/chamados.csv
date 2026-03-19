@@ -1,0 +1,16 @@
+id,cliente,email,data_abertura,categoria,descricao,status,prioridade,produto,resolucao
+1001,Maria Silva,maria.silva@email.com,2025-03-01,Troca/Devolução,Notebook TechBook Essentials apresentou tela piscando após 15 dias de uso,Em andamento,Alta,TechBook Essentials 14,Aguardando coleta para troca
+1002,João Santos,joao.santos@email.com,2025-03-02,Dúvida Produto,Quer saber se o TechBook Dev Pro roda Docker e WSL2 sem problemas,Resolvido,Média,TechBook Dev Pro 15,Confirmado compatibilidade total com Docker e WSL2
+1003,Ana Oliveira,ana.oliveira@email.com,2025-03-03,Frete,Pedido #8847 ainda não chegou - prazo era 5 dias úteis e já passaram 8,Em andamento,Alta,,Transportadora notificada - novo prazo 2 dias úteis
+1004,Carlos Ferreira,carlos.f@email.com,2025-03-04,Pagamento,Pix não foi reconhecido mas valor foi debitado da conta,Resolvido,Crítica,,Pagamento localizado e confirmado manualmente
+1005,Beatriz Lima,bia.lima@email.com,2025-03-04,Garantia,Mouse TechMouse Gamer X3 parou de funcionar após 3 meses,Em andamento,Média,TechMouse Gamer X3,Produto em análise técnica
+1006,Roberto Almeida,roberto.a@email.com,2025-03-05,Dúvida Produto,Qual a diferença entre TechView 27 QHD e TechView 32 4K para uso em design,Resolvido,Baixa,TechView 27 QHD,Recomendado TechView 32 4K por cobertura de cores superior
+1007,Fernanda Costa,fernanda.c@email.com,2025-03-05,Troca/Devolução,Quero devolver teclado TechKeys Pro - não gostei do tipo de switch,Resolvido,Baixa,TechKeys Pro,Devolução processada dentro do prazo de arrependimento
+1008,Lucas Mendes,lucas.m@email.com,2025-03-06,Frete,Pedido #9102 mostra como entregue mas não recebi,Em andamento,Alta,,Investigação aberta com transportadora
+1009,Patrícia Souza,patricia.s@email.com,2025-03-06,TechPoints,Quero saber meu saldo de TechPoints e como resgatar,Resolvido,Baixa,,Saldo informado: 1.250 pontos - nível Prata
+1010,Diego Martins,diego.m@email.com,2025-03-07,Garantia,Notebook TechBook Creator com manchas amarelas na tela - comprado há 8 meses,Em andamento,Alta,TechBook Creator 16,Encaminhado para garantia do fabricante
+1011,Camila Rodrigues,camila.r@email.com,2025-03-07,Dúvida Produto,Preciso de um notebook para meu filho que vai começar faculdade de engenharia,Resolvido,Média,,Recomendado TechBook Dev Pro 15 por custo-benefício
+1012,Marcos Barbosa,marcos.b@email.com,2025-03-08,Pagamento,Parcela do cartão veio com valor diferente do combinado,Em andamento,Alta,,Verificando junto à operadora do cartão
+1013,Pedro Henrique,pedro.h@email.com,2026-03-09,Defeito/Produto com problema (pixel morto),Monitor TechView 27 QHD chegou com um pixel morto. Solicita abertura de chamado para suporte/troca.,Aberto,Média,Monitor TechView 27 QHD,
+1014,Cliente,cliente@email.com,2026-03-09,Geral,"Abrir um novo chamado urgente para tela piscando persistente no TechBook Essentials, referenciando o chamado anterior encontrado, registrando recorrência do defeito e solicitando prioridade (orientar para troca/assistência conforme política e disponibilidade).",Aberto,Média,,
+1015,Cliente,cliente@email.com,2026-03-09,Geral,"Abrir chamado caso seja necessário coletar preferências do cliente (tipo de jogo, orçamento, mão/pegada, preferência com/sem fio) para uma recomendação personalizada.",Aberto,Média,,
